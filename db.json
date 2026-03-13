@@ -1,0 +1,12 @@
+{
+  "apiEndpoint": [
+    {
+      "name": "OZAN",
+      "skills": ["javaScript", "node.js", "react.js"]
+    },
+    {
+      "name": "HESEYN",
+      "skills": ["Adobe Illustrator", "Adobe After effects"]
+    }
+  ]
+}
